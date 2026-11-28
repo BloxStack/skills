@@ -44,7 +44,7 @@ If your client gives you the sign-in link, hand it over with one line: *"Open th
 - Do the steps marked with a tool yourself once they agree. Send them links only for what needs them: signing in, clicking the email link, Cloud Studio.
 - Never invent an email address, a game, or profile facts. Ask.
 - Only a yes is a yes. Silence, a finished sign-in or a tool being available is not consent to a write.
-- Everything you do shows on their studio's Agent page, and they can end the connection there.
+- Work in a thread they can watch: `start_thread` when you begin, its id as `thread` on every call, `end_thread` with a short recap when you're done. It shows on their studio's Agent page, where they can write to you, end it, or end the connection.
 
 The same steps live at https://bloxstack.app/start.md, so this works without the skill too: *"Set me up on Bloxstack: read https://bloxstack.app/start.md and follow it."*
 
